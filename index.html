@@ -6,16 +6,18 @@
   <meta name="description" content="Northstar is a digital agency building bold brands and digital experiences.">
   <title>Northstar — Digital Agency</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
-<body>
+<body data-page="home">
   <header class="site-header">
-    <a class="logo" href="#" aria-label="Northstar home">Northstar<span>.</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#services">Services</a>
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
+    <a class="logo" href="index.html" aria-label="Northstar home">Northstar<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="about.html">About</a>
     </nav>
-    <a class="header-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+    <a class="header-cta" href="mailto:hello@northstar.studio">Let's talk <span aria-hidden="true">↗</span></a>
   </header>
 
   <main>
@@ -24,7 +26,7 @@
         <p class="eyebrow">Independent digital agency</p>
         <h1>We make brands<br><em>impossible</em> to ignore.</h1>
         <p class="hero-text">Strategy, design and technology for ambitious teams ready to make their next move.</p>
-        <a class="button" href="#work">Explore our work <span aria-hidden="true">↓</span></a>
+        <a class="button" href="work.html">Explore our work <span aria-hidden="true">↓</span></a>
       </div>
       <div class="hero-art" aria-hidden="true">
         <div class="orb orb-one"></div>
@@ -34,7 +36,7 @@
       </div>
     </section>
 
-    <section class="services" id="services">
+    <section class="services reveal" id="services">
       <div class="section-heading">
         <p class="eyebrow">What we do</p>
         <h2>From first thought<br>to final detail.</h2>
@@ -58,7 +60,7 @@
       </div>
     </section>
 
-    <section class="work" id="work">
+    <section class="work reveal" id="work">
       <div class="work-heading">
         <p class="eyebrow">Selected work</p>
         <h2>Recent projects</h2>
@@ -95,7 +97,7 @@
       </div>
     </section>
 
-    <section class="about" id="about">
+    <section class="about reveal" id="about">
       <p class="eyebrow">Our approach</p>
       <blockquote>Small team.<br><em>Big energy.</em></blockquote>
       <p>We work closely with our clients, combining senior talent and a no-nonsense process to turn complex challenges into simple, powerful outcomes.</p>
